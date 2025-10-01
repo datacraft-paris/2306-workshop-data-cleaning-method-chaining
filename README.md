@@ -1,4 +1,9 @@
-# ATELIER – DATA CLEANING ET PROGRAMMATION METHOD CHAINING (PANDAS)
+<p align="center">
+  <img src="assets/datacraft_logo.svg" alt="Logo" width="337"/>
+</p>
+<br/>
+
+# DATA CLEANING ET PROGRAMMATION METHOD CHAINING (PANDAS) - 2023/06/30
 
 Au fil des ans, la librairie pandas est devenue incontournable dans les phases de chargement, de compréhension, de préparation et de transformation des données. Elle est également très utile pour produire des indicateurs statistiques et des graphiques.
 
